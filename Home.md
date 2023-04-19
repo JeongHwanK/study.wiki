@@ -13,6 +13,6 @@ Welcome to the study wiki!
 ### 위키 목록
 * 용어1
 * 용어2
- * 용어2-1
+  * 용어2-1
 # 문서 링크
 [test](https://github.com/JeongHwanK/study)
